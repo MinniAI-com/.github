@@ -7,6 +7,8 @@ specifically curated memory files. A small core loads every turn; the rest loads
 when a task needs it. Same model, fewer tokens per turn.
 
 Built on AWS. Minni Labs participates in AWS Activate, the AWS program for startups.
+Our database and servers run in AWS's US East (N. Virginia) region, encrypted, with backups
+copied to a second US region.
 
 ## Products
 
