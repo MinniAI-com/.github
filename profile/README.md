@@ -16,7 +16,7 @@ copied to a second US region.
 |---|---|---|
 | **MinniMemoryMCP** | MCP server that cuts Claude Code and Codex token usage by keeping agent memory small and on demand. Runs on your computer, keeps every line. | `npm i -g minnimemory; minnimemory install` · [npm](https://www.npmjs.com/package/minnimemory) · [docs](https://minniai.com/minnimemorymcp/docs) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) |
 | **MinniCode** | The Open-LLM coding agent for your terminal, in beta. Reads the code, edits, runs tests, opens pull requests. | Windows (PowerShell): `irm https://minniai.com/install \| iex` · macOS and Linux: `curl -fsSL https://minniai.com/install \| sh` · [minniai.com/minnicode](https://minniai.com/minnicode) · [docs](https://minniai.com/minnicode/docs) |
-| **MinniTuner** | AI workstation optimization agent: tunes a Windows PC to run local models. In early development, no download yet. | [minniai.com/minnituner](https://minniai.com/minnituner) |
+| **MinniTuner** | AI workstation optimization agent: tunes a Windows PC to run local models. Experimental and in early development; no download yet. | [minniai.com/minnituner](https://minniai.com/minnituner) |
 
 ## Learn
 
