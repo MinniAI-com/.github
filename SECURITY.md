@@ -5,7 +5,7 @@ Please **do not** report security problems in public issues, pull requests or di
 
 Report them privately instead:
 1. **Preferred:** on the affected repository, open the **Security** tab and click **Report a vulnerability**.
-2. Or email **minnimemory@gmail.com** with "Security" in the subject.
+2. Or email **admin@minniai.com** with "Security" in the subject.
 
 Please include:
 - the affected repository and version,
