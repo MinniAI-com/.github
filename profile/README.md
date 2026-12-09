@@ -16,7 +16,6 @@ copied to a second US region.
 |---|---|---|
 | **MinniMemoryMCP** | MCP server that cuts Claude Code and Codex token usage by keeping agent memory small and on demand. Runs on your computer, keeps every line. | `npx -y minnimemory init .` · [npm](https://www.npmjs.com/package/minnimemory) · [docs](https://minniai.com/minnimemorymcp/docs) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) |
 | **MinniCode** | Low-token coding agent for your terminal that runs on open models. Reads the code, edits, runs tests, opens pull requests. | [minniai.com/minnicode](https://minniai.com/minnicode) · [docs](https://minniai.com/minnicode/docs) |
-| **MinniTuner** | PC and hardware optimization agent for Windows. Checks GPU driver, power plan, background load and game settings, then proposes a plan. | [minniai.com/minnituner](https://minniai.com/minnituner) |
 
 ## Learn
 
