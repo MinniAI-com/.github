@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Minni AI's repositories, issues, pull requests and discussions are open to everyone. We want them to be welcoming and useful.
+Minni AI Corp.'s repositories, issues, pull requests and discussions are open to everyone. We want them to be welcoming and useful.
 
 ## Expected
 - Be respectful and patient, especially with people who are new.
@@ -15,6 +15,6 @@ Minni AI's repositories, issues, pull requests and discussions are open to every
 - Spam, or repeatedly derailing a discussion.
 
 ## Enforcement
-Maintainers may edit or remove comments, close issues and pull requests, and block people who break this code, on any Minni AI repository.
+Maintainers may edit or remove comments, close issues and pull requests, and block people who break this code, on any Minni AI Corp. repository.
 
 Report a problem to **admin@minniai.com**. Reports are kept private, and we reply as soon as we can.
