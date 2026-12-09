@@ -1,6 +1,6 @@
-# Contributing to Minni AI
+# Contributing to Minni AI Corp.
 
-Thanks for helping. This guide applies to every public Minni AI repository that does not have its own.
+Thanks for helping. This guide applies to every public Minni AI Corp. repository that does not have its own.
 
 ## Before you start
 - **Bugs:** open an issue with the bug template. Include the version, your OS, and the steps to reproduce it.
