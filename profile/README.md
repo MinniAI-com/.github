@@ -2,7 +2,7 @@
 
 **Website:** [minniai.com](https://minniai.com) · **Contact:** [admin@minniai.com](mailto:admin@minniai.com)
 
-Minni AI Corp. is a software and hardware optimization R&D company.
+Minni AI Corp. is an AI agent optimization R&D company.
 
 Coding agents re-read their whole memory on every turn, and you pay for it each time.
 Our tools keep a small core that loads every turn and load the rest only when a task
