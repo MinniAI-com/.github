@@ -1,5 +1,7 @@
 # Minni AI
 
+**Website:** [minniai.com](https://minniai.com) · **Contact:** [admin@minniai.com](mailto:admin@minniai.com)
+
 Minni AI is a software and hardware optimization R&D company. We build tools that make AI agents and local models cheaper and faster.
 
 Our thesis: token usage for AI agents can be reduced with optimized interfaces and
