@@ -17,4 +17,4 @@ Minni AI's repositories, issues, pull requests and discussions are open to every
 ## Enforcement
 Maintainers may edit or remove comments, close issues and pull requests, and block people who break this code, on any Minni AI repository.
 
-Report a problem to **minnimemory@gmail.com**. Reports are kept private, and we reply as soon as we can.
+Report a problem to **admin@minniai.com**. Reports are kept private, and we reply as soon as we can.
