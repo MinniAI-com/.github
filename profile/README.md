@@ -6,7 +6,7 @@ Our thesis: token usage for AI agents can be reduced with optimized interfaces a
 specifically curated memory files. A small core loads every turn; the rest loads only
 when a task needs it. Same model, fewer tokens per turn.
 
-Built on AWS. Minni Labs participates in AWS Activate, the AWS program for startups.
+Minni AI participates in AWS Activate, the AWS program for startups.
 Our database and servers run in AWS's US East (N. Virginia) region, encrypted, with backups
 copied to a second US region.
 
@@ -15,7 +15,7 @@ copied to a second US region.
 | | What it does | Get it |
 |---|---|---|
 | **MinniMemoryMCP** | MCP server that cuts Claude Code and Codex token usage by keeping agent memory small and on demand. Runs on your computer, keeps every line. | `npx -y minnimemory init .` · [npm](https://www.npmjs.com/package/minnimemory) · [docs](https://minniai.com/minnimemorymcp/docs) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) |
-| **MinniCode** | Low-token coding agent for your terminal that runs on open models. Reads the code, edits, runs tests, opens pull requests. | [minniai.com/minnicode](https://minniai.com/minnicode) · [docs](https://minniai.com/minnicode/docs) |
+| **MinniCode** | The Open-LLM coding agent for your terminal. Reads the code, edits, runs tests, opens pull requests. | [minniai.com/minnicode](https://minniai.com/minnicode) · [docs](https://minniai.com/minnicode/docs) |
 | **MinniTuner** | AI workstation optimization agent: tunes a Windows PC to run local models. In early development, no download yet. | [minniai.com/minnituner](https://minniai.com/minnituner) |
 
 ## Learn
