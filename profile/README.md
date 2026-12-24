@@ -34,7 +34,7 @@ Our own low-cost, open-model coding agent for your terminal, in beta. You pick t
 your code, makes the change, runs the tests and opens pull requests.
 
 <p align="center">
-  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode-build.png" alt="MinniCode in a terminal, in auto mode. It was asked to build a budget tracker app with charts. It wrote index.html with 234 lines, ran a check that passed and said the app is built." width="760"></a>
+  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode-terminal.png" alt="The MinniCode terminal in auto mode. It was asked to build a budget tracker app with charts. It wrote index.html with 234 lines, ran a check that passed and said the app is built." width="760"></a>
 </p>
 
 ```bash
