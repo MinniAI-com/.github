@@ -1,40 +1,96 @@
-# Minni AI
+<p align="center">
+  <a href="https://minniai.com">
+    <img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/logo.png" alt="Minni AI logo" width="130">
+  </a>
+</p>
 
-**Website:** [minniai.com](https://minniai.com) · **Contact:** [admin@minniai.com](mailto:admin@minniai.com)
+<h1 align="center">Minni AI</h1>
 
-Agentic Software & Hardware Optimization, with Minni AI. Our Software line (MinniMemoryMCP, MinniCode and MinniMemoryAgent) cuts the token spend of AI coding agents. Our Hardware line (Buzz) makes the Windows PC you already own faster.
+<p align="center"><b>Agentic Software &amp; Hardware Optimization, with Minni AI.</b></p>
+
+<p align="center">
+  Our software cuts the token spend of AI coding agents.<br>
+  Our hardware line makes the Windows PC you already own faster.
+</p>
+
+<p align="center">
+  <a href="https://minniai.com">Website</a> ·
+  <a href="https://minniai.com/evidence">Measured results</a> ·
+  <a href="https://minniai.com/learn">Guides</a> ·
+  <a href="https://www.youtube.com/@MinniLabs">YouTube</a> ·
+  <a href="https://x.com/minnilabs">X</a> ·
+  <a href="mailto:admin@minniai.com">Contact</a>
+</p>
+
+---
+
+## Software
+
+### [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
+
+[![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
+
+Our own low-cost, open-model coding agent for your terminal, in beta. You pick the model. It reads
+your code, shows you each change, runs the tests and opens pull requests.
+
+<p align="center">
+  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode.png" alt="MinniCode in a terminal. It shows the one line it wants to change and asks before it writes." width="760"></a>
+</p>
+
+```bash
+# macOS and Linux
+curl -fsSL https://minniai.com/install | sh
+
+# Windows (PowerShell)
+irm https://minniai.com/install | iex
+```
+
+[Code](https://github.com/MinniAI-com/minnicode-cli) · [Docs](https://minniai.com/minnicode/docs) · [Website](https://minniai.com/minnicode)
+
+### [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
+
+[![npm version](https://img.shields.io/npm/v/minnimemory?style=flat-square&label=npm&color=8c7dff)](https://www.npmjs.com/package/minnimemory)
 
 Coding agents re-read their whole memory on every turn, and you pay for it each time.
-Our tools keep a small core that loads every turn and load the rest only when a task
-needs it. Same model, fewer tokens.
+MinniMemoryMCP keeps a small core that loads every turn, and loads the rest only when a task needs
+it. We measured **37.7% lower session cost** than native Claude Code on our test memory, with the
+same answers.
 
-Built on AWS. Minni AI Corp. participates in AWS Activate, the AWS program for startups.
-Our database and servers run in AWS's US East (N. Virginia) region, encrypted, with backups
-copied to a second US region.
+```bash
+npm i -g minnimemory
+minnimemory install
+```
 
-## Products
+[npm](https://www.npmjs.com/package/minnimemory) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) · [Docs](https://minniai.com/minnimemorymcp/docs) · [How we measured it](https://minniai.com/evidence)
 
-| | What it does | Get it |
-|---|---|---|
-| **MinniMemoryMCP** | An MCP server that cuts the tokens Claude Code and Codex spend re-reading your memory. It runs on your computer and keeps every line. | `npm i -g minnimemory; minnimemory install` · [npm](https://www.npmjs.com/package/minnimemory) · [docs](https://minniai.com/minnimemorymcp/docs) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) |
-| **MinniCode** | Our own low-cost, open-model coding agent for your terminal, in beta. It reads your code, makes edits you approve, runs the tests and opens pull requests. | Windows (PowerShell): `irm https://minniai.com/install \| iex` · macOS and Linux: `curl -fsSL https://minniai.com/install \| sh` · [minniai.com/minnicode](https://minniai.com/minnicode) · [docs](https://minniai.com/minnicode/docs) |
-| **MinniMemoryAgent** | For companies. Keeps your coding agents' memory healthy across every repo: a free Report per repo, and Upkeep that opens a pull request when memory drifts. | Ask us at [minniai.com/minnimemoryagent](https://minniai.com/minnimemoryagent) |
-| **Buzz** | Buzz, your PC optimization Agent. A Windows app that checks your PC and applies only the speed tweaks you pick. A restore point comes first, and Undo puts changes back. Basic is free. Buzz Pro is $19.99 USD a month. | [Download at minniai.com/buzz](https://minniai.com/buzz) |
+### [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
+
+For companies. It keeps your coding agents' memory healthy across every repo: a free Report per
+repo, and Upkeep that opens a pull request when memory drifts.
+
+[Talk to us](https://minniai.com/minnimemoryagent)
+
+## Hardware
+
+### [Buzz](https://minniai.com/buzz)
+
+Buzz, your PC optimization Agent. A Windows app that checks your PC and applies only the speed
+tweaks you pick. A restore point comes first, and Undo puts changes back. Basic is free. Buzz Pro
+is $19.99 USD a month.
+
+[Download for Windows](https://minniai.com/buzz)
 
 ## Learn
 
 - [How to reduce Claude Code token usage](https://minniai.com/learn/reduce-claude-code-token-usage)
 - [How to reduce Codex token usage](https://minniai.com/learn/reduce-codex-token-usage)
-- [Claude Code usage limit reached: what to do](https://minniai.com/learn/claude-code-usage-limit-reached)
 - [Open-LLM coding agents compared](https://minniai.com/learn/open-llm-coding-agents)
-- [How to run a coding agent on free, open models](https://minniai.com/learn/run-a-coding-agent-on-free-open-models)
 - [How to optimize Windows 11 for gaming](https://minniai.com/learn/optimize-windows-11-for-gaming)
-- [How to run an LLM locally on Windows 11](https://minniai.com/learn/run-llm-locally-windows-11)
-- [Measured results](https://minniai.com/evidence)
+- [All guides](https://minniai.com/learn)
 
-More guides: [minniai.com/learn](https://minniai.com/learn).
+---
 
-## Contact
-
-Report a security issue privately, as [SECURITY.md](https://github.com/MinniAI-com/.github/blob/main/SECURITY.md) explains.
-Our videos are on [youtube.com/@MinniLabs](https://www.youtube.com/@MinniLabs). AI agents can start at [minniai.com/agents.md](https://minniai.com/agents.md).
+<p align="center">
+  <sub>Built on AWS. Minni AI Corp. participates in AWS Activate, the AWS program for startups.</sub><br>
+  <sub>Found a security problem? <a href="https://github.com/MinniAI-com/.github/blob/main/SECURITY.md">Report it privately</a>. AI agents can start at <a href="https://minniai.com/agents.md">minniai.com/agents.md</a>.</sub>
+</p>
