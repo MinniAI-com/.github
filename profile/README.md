@@ -31,10 +31,10 @@
 [![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
 
 Our own low-cost, open-model coding agent for your terminal, in beta. You pick the model. It reads
-your code, shows you each change, runs the tests and opens pull requests.
+your code, makes the change, runs the tests and opens pull requests.
 
 <p align="center">
-  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode.png" alt="MinniCode in a terminal. It shows the one line it wants to change and asks before it writes." width="760"></a>
+  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode-build.png" alt="MinniCode in a terminal, in auto mode. It was asked to build a budget tracker app with charts. It wrote index.html with 234 lines, ran a check that passed and said the app is built." width="760"></a>
 </p>
 
 ```bash
