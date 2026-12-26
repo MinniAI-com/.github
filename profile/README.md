@@ -53,8 +53,7 @@ irm https://minniai.com/install | iex
 
 Coding agents re-read their whole memory on every turn, and you pay for it each time.
 MinniMemoryMCP keeps a small core that loads every turn, and loads the rest only when a task needs
-it. We measured **37.7% lower session cost** than native Claude Code on our test memory, with the
-same answers.
+it. It cuts Claude Code session cost by **an estimated 25 to 35%**, based on our testing.
 
 ```bash
 npm i -g minnimemory
@@ -74,9 +73,9 @@ repo, and Upkeep that opens a pull request when memory drifts.
 
 ### [Buzz](https://minniai.com/buzz)
 
-Buzz, your PC optimization Agent. A Windows app that checks your PC and applies only the speed
-tweaks you pick. A restore point comes first, and Undo puts changes back. Basic is free. Buzz Pro
-is $19.99 USD a month.
+Buzz, your PC optimization Agent. A Windows app that checks your PC and suggests changes for
+speed and FPS. It changes only what you approve, and shows what can be undone before you apply it.
+Basic is free. Buzz Pro is $19.99 USD a month.
 
 [Download for Windows](https://minniai.com/buzz)
 
