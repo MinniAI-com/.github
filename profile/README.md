@@ -6,11 +6,11 @@
 
 <h1 align="center">Minni AI</h1>
 
-<p align="center"><b>Agentic Software &amp; Hardware Optimization, with Minni AI.</b></p>
+<p align="center"><b>AI Agent Optimization, by Minni AI.</b></p>
 
 <p align="center">
-  Our software cuts the token spend of AI coding agents.<br>
-  Our hardware line makes the Windows PC you already own faster.
+  Minni AI is an AI agent optimization R&amp;D company.<br>
+  Our tools cut the token spend of AI coding agents.
 </p>
 
 <p align="center">
@@ -23,8 +23,6 @@
 </p>
 
 ---
-
-## Software
 
 ### [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
 
@@ -69,22 +67,11 @@ repo, and Upkeep that opens a pull request when memory drifts.
 
 [Talk to us](https://minniai.com/minnimemoryagent)
 
-## Hardware
-
-### [Buzz](https://minniai.com/buzz)
-
-Buzz, your PC optimization Agent. A Windows app that checks your PC and suggests changes for
-speed and FPS. It changes only what you approve, and shows what can be undone before you apply it.
-Basic is free. Buzz Pro is $19.99 USD a month.
-
-[Download for Windows](https://minniai.com/buzz)
-
 ## Learn
 
 - [How to reduce Claude Code token usage](https://minniai.com/learn/reduce-claude-code-token-usage)
 - [How to reduce Codex token usage](https://minniai.com/learn/reduce-codex-token-usage)
 - [Open-LLM coding agents compared](https://minniai.com/learn/open-llm-coding-agents)
-- [How to optimize Windows 11 for gaming](https://minniai.com/learn/optimize-windows-11-for-gaming)
 - [All guides](https://minniai.com/learn)
 
 ---
