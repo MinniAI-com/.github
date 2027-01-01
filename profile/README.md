@@ -6,7 +6,10 @@
 
 <h1 align="center">Minni AI</h1>
 
-<p align="center"><b>AI Agent Optimization, by Minni AI.</b></p>
+<p align="center">
+  <b>Reduce your AI Token Spend</b><br>
+  AI Agent Optimization with Minni AI
+</p>
 
 <p align="center">
   Minni AI is an AI agent optimization R&amp;D company.<br>
@@ -24,27 +27,6 @@
 
 ---
 
-## [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
-
-[![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
-
-Our own low-cost, open-model coding agent for your terminal, in beta. You pick the model. It reads
-your code, makes the change, runs the tests and opens pull requests.
-
-<p align="center">
-  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode-terminal.png" alt="The MinniCode terminal in auto mode. It was asked to build a budget tracker app with charts. It wrote index.html with 234 lines, ran a check that passed and said the app is built." width="760"></a>
-</p>
-
-```bash
-# macOS and Linux
-curl -fsSL https://minniai.com/install | sh
-
-# Windows (PowerShell)
-irm https://minniai.com/install | iex
-```
-
-[Code](https://github.com/MinniAI-com/minnicode-cli) · [Docs](https://minniai.com/minnicode/docs) · [Website](https://minniai.com/minnicode)
-
 ## [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
 
 [![npm version](https://img.shields.io/npm/v/minnimemory?style=flat-square&label=npm&color=8c7dff)](https://www.npmjs.com/package/minnimemory)
@@ -60,10 +42,31 @@ minnimemory install
 
 [npm](https://www.npmjs.com/package/minnimemory) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) · [Docs](https://minniai.com/minnimemorymcp/docs) · [How we measured it](https://minniai.com/evidence)
 
+## [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
+
+[![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
+
+Our own low-cost, open-model coding agent for your terminal. You pick the model. It reads your
+code, makes the change, runs the tests and opens pull requests.
+
+<p align="center">
+  <a href="https://github.com/MinniAI-com/minnicode-cli"><img src="https://raw.githubusercontent.com/MinniAI-com/.github/main/profile/assets/minnicode-terminal.png" alt="The MinniCode terminal in auto mode. It was asked to build a budget tracker app with charts. It wrote index.html with 234 lines, ran a check that passed and said the app is built." width="760"></a>
+</p>
+
+```bash
+# macOS and Linux
+curl -fsSL https://minniai.com/install | sh
+
+# Windows (PowerShell)
+irm https://minniai.com/install | iex
+```
+
+[Code](https://github.com/MinniAI-com/minnicode-cli) · [Docs](https://minniai.com/minnicode/docs) · [Website](https://minniai.com/minnicode)
+
 ## [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
 
-For companies. It keeps your coding agents' memory healthy across every repo: a free Report per
-repo, and Upkeep that opens a pull request when memory drifts.
+For businesses. A free Report shows what your coding agents load in each repo and what it costs.
+Upkeep opens a pull request when something needs fixing.
 
 [Talk to us](https://minniai.com/minnimemoryagent)
 
