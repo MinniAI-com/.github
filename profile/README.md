@@ -6,7 +6,10 @@
 
 <h1 align="center">Minni AI</h1>
 
-<p align="center"><b>AI Agent Optimization</b></p>
+<p align="center">
+  <b>Reduce your AI Token Spend</b><br>
+  AI Agent Optimization with Minni AI
+</p>
 
 <p align="center">
   Minni AI is an AI agent optimization R&amp;D company.<br>
