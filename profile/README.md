@@ -24,7 +24,7 @@
 
 ---
 
-### [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
+## [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
 
 [![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
 
@@ -45,7 +45,7 @@ irm https://minniai.com/install | iex
 
 [Code](https://github.com/MinniAI-com/minnicode-cli) · [Docs](https://minniai.com/minnicode/docs) · [Website](https://minniai.com/minnicode)
 
-### [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
+## [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
 
 [![npm version](https://img.shields.io/npm/v/minnimemory?style=flat-square&label=npm&color=8c7dff)](https://www.npmjs.com/package/minnimemory)
 
@@ -60,7 +60,7 @@ minnimemory install
 
 [npm](https://www.npmjs.com/package/minnimemory) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) · [Docs](https://minniai.com/minnimemorymcp/docs) · [How we measured it](https://minniai.com/evidence)
 
-### [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
+## [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
 
 For companies. It keeps your coding agents' memory healthy across every repo: a free Report per
 repo, and Upkeep that opens a pull request when memory drifts.
