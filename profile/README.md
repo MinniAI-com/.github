@@ -6,11 +6,11 @@
 
 <h1 align="center">Minni AI</h1>
 
-<p align="center"><b>Agentic Software &amp; Hardware Optimization, with Minni AI.</b></p>
+<p align="center"><b>AI Agent Optimization, by Minni AI.</b></p>
 
 <p align="center">
-  Our software cuts the token spend of AI coding agents.<br>
-  Our hardware line makes the Windows PC you already own faster.
+  Minni AI is an AI agent optimization R&amp;D company.<br>
+  Our tools cut the token spend of AI coding agents.
 </p>
 
 <p align="center">
@@ -24,9 +24,7 @@
 
 ---
 
-## Software
-
-### [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
+## [MinniCode](https://github.com/MinniAI-com/minnicode-cli)
 
 [![Open source, MIT License](https://img.shields.io/badge/open%20source-MIT-8c7dff?style=flat-square)](https://github.com/MinniAI-com/minnicode-cli/blob/main/LICENSE)
 
@@ -47,7 +45,7 @@ irm https://minniai.com/install | iex
 
 [Code](https://github.com/MinniAI-com/minnicode-cli) · [Docs](https://minniai.com/minnicode/docs) · [Website](https://minniai.com/minnicode)
 
-### [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
+## [MinniMemoryMCP](https://minniai.com/minnimemorymcp)
 
 [![npm version](https://img.shields.io/npm/v/minnimemory?style=flat-square&label=npm&color=8c7dff)](https://www.npmjs.com/package/minnimemory)
 
@@ -62,29 +60,18 @@ minnimemory install
 
 [npm](https://www.npmjs.com/package/minnimemory) · [Claude Code plugin](https://github.com/MinniAI-com/minnimemory-plugin) · [Docs](https://minniai.com/minnimemorymcp/docs) · [How we measured it](https://minniai.com/evidence)
 
-### [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
+## [MinniMemoryAgent](https://minniai.com/minnimemoryagent)
 
 For companies. It keeps your coding agents' memory healthy across every repo: a free Report per
 repo, and Upkeep that opens a pull request when memory drifts.
 
 [Talk to us](https://minniai.com/minnimemoryagent)
 
-## Hardware
-
-### [Buzz](https://minniai.com/buzz)
-
-Buzz, your PC optimization Agent. A Windows app that checks your PC and suggests changes for
-speed and FPS. It changes only what you approve, and shows what can be undone before you apply it.
-Basic is free. Buzz Pro is $19.99 USD a month.
-
-[Download for Windows](https://minniai.com/buzz)
-
 ## Learn
 
 - [How to reduce Claude Code token usage](https://minniai.com/learn/reduce-claude-code-token-usage)
 - [How to reduce Codex token usage](https://minniai.com/learn/reduce-codex-token-usage)
 - [Open-LLM coding agents compared](https://minniai.com/learn/open-llm-coding-agents)
-- [How to optimize Windows 11 for gaming](https://minniai.com/learn/optimize-windows-11-for-gaming)
 - [All guides](https://minniai.com/learn)
 
 ---
